@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quizzes - B.Com Exam Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function checkAnswer() {
+      let answer = document.querySelector('input[name="q1"]:checked').value;
+      if(answer === "c") {
+        alert("Correct! Demand decreases when price increases.");
+      } else {
+        alert("Oops! Try again.");
+      }
+    }
+  </script>
+</head>
+<body>
+  <header><h1>🎯 Practice Quizzes</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="notes.html">Notes</a>
+    <a href="syllabus.html">Syllabus</a>
+    <a href="papers.html">Past Papers</a>
+    <a href="quizzes.html">Quizzes</a>
+  </nav>
+  <main>
+    <h2>Business Economics Quiz</h2>
+    <p>Q1: What happens to demand when price increases?</p>
+    <label><input type="radio" name="q1" value="a"> Demand increases</label><br>
+    <label><input type="radio" name="q1" value="b"> Demand stays the same</label><br>
+    <label><input type="radio" name="q1" value="c"> Demand decreases</label><br>
+    <button onclick="checkAnswer()">Submit</button>
+  </main>
+</body>
+</html>
